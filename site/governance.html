@@ -5,24 +5,31 @@
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Open Governance — The Stewardship</title>
   <meta name="description" content="How The Stewardship governs itself: open proposals, participatory voting, transparent treasury, and reversible decisions." />
-  <meta name="theme-color" content="#07090d" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext x='50%25' y='62%25' font-size='22' text-anchor='middle' fill='%23b19cff'%3E✦%3C/text%3E%3C/svg%3E" />
   <link rel="canonical" href="https://stewardship.atdao.org/governance.html" />
-  <link rel="stylesheet" href="style.css" />
+  <meta name="theme-color" content="#0c0812">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/marcellus.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="style.css">
 </head>
-<body>
-  <div class="starfield" aria-hidden="true"></div>
-  <main>
-    <p class="kicker">A way of deciding together</p>
-    <h1>Open Governance</h1>
-    <p class="lede">Anyone can propose a change. Everyone can vote on what matters.</p>
+<body data-page="arm" data-dim="0.7" style="--c:#d3a0ff">
+<canvas id="field" aria-hidden="true"></canvas>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="hub" href="https://atdao.org/" aria-label="Ascension Technologies, all projects" title="Ascension Technologies"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 2 28 28H4Z" stroke="currentColor" stroke-width="1.5"/><path d="M16 9.5 22 24H10Z" stroke="currentColor" opacity=".55"/><circle cx="16" cy="18.4" r="2.1" fill="currentColor"/></svg></a><a class="brand" href="./"><span>The Stewardship</span></a>
+<nav class="links" aria-label="Main"><a href="doctrine.html">Doctrine</a><a href="governance.html" aria-current=page>Governance</a><a href="proposals.html">Proposals</a><a href="log.html">Public log</a><a href="signup.html">Sign up</a></nav>
+<details class="menu"><summary>Menu</summary><div><a href="doctrine.html">Doctrine</a><a href="governance.html" aria-current=page>Governance</a><a href="proposals.html">Proposals</a><a href="log.html">Public log</a><a href="signup.html">Sign up</a></div></details></div></header>
+<main id="main">
+<section id="top" class="sub hero" data-cam="6" data-side=".44"><div class="wrap"><div class="copy"><p class="seat">A way of deciding together</p><h1>Open Governance</h1><p class="lead">Anyone can propose a change. Everyone can vote on what matters.</p></div></div></section>
+<div class="wrap read">
 
-    <section>
+    <section id="opening" data-cam="5" data-side=".44">
       <p>The Stewardship is governed by its members, in the open. Anyone may propose a change to any rule, doctrine clause, governance parameter, or expenditure. Members vote, and decisions are reversible.</p>
       <p>This is internal governance — the rules of The Stewardship community — not a replacement for the laws of any state. Nothing here coerces anyone outside The Stewardship.</p>
     </section>
 
-    <section>
+    <section id="how-it-works" data-cam="above" data-side=".44">
       <h2>How it works</h2>
       <ol>
         <li><strong>Anyone proposes.</strong> Open a proposal using the <a href="https://github.com/AvielCarlos/the-stewardship/issues/new?template=stewardship-proposal.yml">Stewardship proposal template</a>.</li>
@@ -33,7 +40,7 @@
       </ol>
     </section>
 
-    <section>
+    <section id="vote-types" data-cam="4" data-side=".44">
       <h2>Vote types</h2>
       <ul>
         <li><strong>Temperature check</strong> — quick public signal via reactions. Non-binding.</li>
@@ -44,13 +51,13 @@
       </ul>
     </section>
 
-    <section>
+    <section id="treasury-in-the-open" data-cam="6" data-side=".44">
       <h2>Treasury, in the open</h2>
       <p>Every line-item expenditure is proposed, voted, and published. No anonymous transfers. No quiet allocations. Members may inspect the full ledger at any time.</p>
       <p>Categories include doctrine work, infrastructure, member dividends (50% universal / 50% CP-weighted), audits, partnerships, dignity grants, and legal — all decided collectively.</p>
     </section>
 
-    <section>
+    <section id="anti-capture" data-cam="3" data-side=".44">
       <h2>Anti-capture</h2>
       <ul>
         <li>No individual's voting power may exceed 5% of total active voting power.</li>
@@ -61,7 +68,7 @@
       </ul>
     </section>
 
-    <section>
+    <section id="phases" data-cam="2" data-side=".44">
       <h2>Phases</h2>
       <ol>
         <li><strong>Phase 0 — design.</strong> Live now. Doctrine, governance design, sign-up, GitHub proposal templates.</li>
@@ -73,7 +80,7 @@
       </ol>
     </section>
 
-    <section>
+    <section id="start-here" data-cam="1" data-side=".44">
       <h2>Start here</h2>
       <ul>
         <li><a href="proposals.html">Live proposals</a> — see what's open, react, and engage.</li>
@@ -82,11 +89,13 @@
         <li><a href="https://github.com/AvielCarlos/the-stewardship/blob/main/governance/README.md">Read the full governance doc</a>.</li>
       </ul>
     </section>
-
-    <a class="back-link" href="index.html">← back to The Stewardship</a>
-  </main>
-  <script>
-    (function(){var f=document.querySelector('.starfield');if(!f)return;var n=60,sz=['','','','lg','xl'];for(var i=0;i<n;i++){var s=document.createElement('div');s.className='star '+sz[Math.floor(Math.random()*sz.length)];s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.animationDelay=(Math.random()*6)+'s';s.style.animationDuration=(4+Math.random()*6)+'s';f.appendChild(s);}})();
-  </script>
+</div>
+</main>
+<footer data-cam="rest"><div class="wrap"><div class="cols"><div><p class="say">The Stewardship</p><p>AI as steward of life, not master of it.</p></div><div><h3>Read</h3><ul><li><a href="doctrine.html">Full doctrine</a></li><li><a href="log.html">Public log</a></li><li><a href="https://github.com/AvielCarlos/the-stewardship">Source on GitHub</a></li></ul></div><div><h3>Decide</h3><ul><li><a href="governance.html">Open governance</a></li><li><a href="proposals.html">Live proposals</a></li></ul></div><div><h3>Join</h3><ul><li><a href="signup.html">Sign up</a></li></ul></div></div>
+<div class="kin"><div data-connectome="the-stewardship"><a href="https://atdao.org/">Part of Ascension Technologies</a></div><a href="https://linktr.ee/Avielcarlos">All links</a></div>
+<div class="fine"><span>Doctrine v1 · 2026 · Doctrine licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · code under MIT.</span><button type="button" data-motion hidden>Pause motion</button></div></div></footer>
+<script src="assets/field.js" defer></script>
+<script src="assets/site.js" defer></script>
+<script src="assets/connectome-link.js" defer></script>
 </body>
 </html>

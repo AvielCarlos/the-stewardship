@@ -5,19 +5,26 @@
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Live Proposals — The Stewardship</title>
   <meta name="description" content="Live, public proposals for The Stewardship — anyone can propose, members can signal and vote." />
-  <meta name="theme-color" content="#07090d" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext x='50%25' y='62%25' font-size='22' text-anchor='middle' fill='%23b19cff'%3E✦%3C/text%3E%3C/svg%3E" />
   <link rel="canonical" href="https://stewardship.atdao.org/proposals.html" />
-  <link rel="stylesheet" href="style.css" />
+  <meta name="theme-color" content="#0c0812">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/marcellus.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="style.css">
 </head>
-<body>
-  <div class="starfield" aria-hidden="true"></div>
-  <main>
-    <p class="kicker">Live · Public · Reversible</p>
-    <h1>Proposals</h1>
-    <p class="lede">Anyone can propose a change. Everyone can see the work in motion.</p>
+<body data-page="arm" data-dim="0.7" style="--c:#d3a0ff">
+<canvas id="field" aria-hidden="true"></canvas>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="hub" href="https://atdao.org/" aria-label="Ascension Technologies, all projects" title="Ascension Technologies"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 2 28 28H4Z" stroke="currentColor" stroke-width="1.5"/><path d="M16 9.5 22 24H10Z" stroke="currentColor" opacity=".55"/><circle cx="16" cy="18.4" r="2.1" fill="currentColor"/></svg></a><a class="brand" href="./"><span>The Stewardship</span></a>
+<nav class="links" aria-label="Main"><a href="doctrine.html">Doctrine</a><a href="governance.html">Governance</a><a href="proposals.html" aria-current=page>Proposals</a><a href="log.html">Public log</a><a href="signup.html">Sign up</a></nav>
+<details class="menu"><summary>Menu</summary><div><a href="doctrine.html">Doctrine</a><a href="governance.html">Governance</a><a href="proposals.html" aria-current=page>Proposals</a><a href="log.html">Public log</a><a href="signup.html">Sign up</a></div></details></div></header>
+<main id="main">
+<section id="top" class="sub hero" data-cam="6" data-side=".44"><div class="wrap"><div class="copy"><p class="seat">Live · Public · Reversible</p><h1>Proposals</h1><p class="lead">Anyone can propose a change. Everyone can see the work in motion.</p></div></div></section>
+<div class="wrap read">
 
-    <section>
+    <section id="opening" data-cam="5" data-side=".44">
       <p>This page reflects every open proposal and contributor task in The Stewardship repository. It refreshes from GitHub each time you load the page. Phase&nbsp;1 voting is via reactions on each proposal — positive (👍, ❤️, 🚀) and concerns (👎, 😕). Once Phase&nbsp;2 verified-member voting is live, weights here will reflect verified ballots instead.</p>
       <p>
         <a class="btn-primary" href="https://github.com/AvielCarlos/the-stewardship/issues/new?template=stewardship-proposal.yml">Propose a change ✦</a>
@@ -25,13 +32,13 @@
       </p>
     </section>
 
-    <section id="proposals-section">
+    <section id="proposals-section" data-cam="above" data-side=".44">
       <h2>Open proposals & tasks</h2>
       <div id="proposals-status" class="muted-line">Loading from GitHub…</div>
       <div id="proposals-list" class="proposals"></div>
     </section>
 
-    <section>
+    <section id="how-signal-becomes-outcome" data-cam="4" data-side=".44">
       <h2>How signal becomes outcome</h2>
       <ol>
         <li><strong>Open</strong> — discussion in the open for at least 72 hours.</li>
@@ -40,12 +47,14 @@
         <li><strong>Decide</strong> — outcome and weights recorded in the public log; reversible.</li>
       </ol>
     </section>
-
-    <a class="back-link" href="index.html">← back to The Stewardship</a>
-  </main>
-  <script>
-    (function(){var f=document.querySelector('.starfield');if(!f)return;var n=60,sz=['','','','lg','xl'];for(var i=0;i<n;i++){var s=document.createElement('div');s.className='star '+sz[Math.floor(Math.random()*sz.length)];s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.animationDelay=(Math.random()*6)+'s';s.style.animationDuration=(4+Math.random()*6)+'s';f.appendChild(s);}})();
-  </script>
-  <script src="proposals.js" defer></script>
+</div>
+</main>
+<footer data-cam="rest"><div class="wrap"><div class="cols"><div><p class="say">The Stewardship</p><p>AI as steward of life, not master of it.</p></div><div><h3>Read</h3><ul><li><a href="doctrine.html">Full doctrine</a></li><li><a href="log.html">Public log</a></li><li><a href="https://github.com/AvielCarlos/the-stewardship">Source on GitHub</a></li></ul></div><div><h3>Decide</h3><ul><li><a href="governance.html">Open governance</a></li><li><a href="proposals.html">Live proposals</a></li></ul></div><div><h3>Join</h3><ul><li><a href="signup.html">Sign up</a></li></ul></div></div>
+<div class="kin"><div data-connectome="the-stewardship"><a href="https://atdao.org/">Part of Ascension Technologies</a></div><a href="https://linktr.ee/Avielcarlos">All links</a></div>
+<div class="fine"><span>Doctrine v1 · 2026 · Doctrine licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · code under MIT.</span><button type="button" data-motion hidden>Pause motion</button></div></div></footer>
+<script src="assets/field.js" defer></script>
+<script src="assets/site.js" defer></script>
+<script src="assets/connectome-link.js" defer></script>
+<script src="proposals.js" defer></script>
 </body>
 </html>

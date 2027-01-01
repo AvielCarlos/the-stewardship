@@ -13,7 +13,7 @@
 .hero .lead{max-width:23.5em}
 
 /* the check */
-.desk{min-height:100svh;display:grid;align-items:center;padding-block:var(--s5) var(--s4);grid-template-columns:minmax(0,1fr) minmax(0,600px)}
+.desk{min-height:100svh;display:grid;align-items:center;padding-block:var(--s5) var(--s4);grid-template-columns:minmax(0,1fr) minmax(0,min(600px,47vw))}
 .desk>*{grid-column:2}
 .desk .pane{padding:clamp(24px,3.2vw,var(--s4))}
 #ask[hidden],#result[hidden],#maker[hidden],#back[hidden],#more[hidden]{display:none}

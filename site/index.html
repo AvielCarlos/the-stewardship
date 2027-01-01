@@ -17,20 +17,20 @@
 <link rel="icon" href="assets/icon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/marcellus.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.css?v=2">
-<link rel="stylesheet" href="style.css?v=1">
+<link rel="stylesheet" href="assets/site.css?v=3">
+<link rel="stylesheet" href="style.css?v=2">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebSite","name":"The Stewardship","url":"https://stewardship.atdao.org/","description":"Ten plain questions that show whether an AI you use is on your side.","publisher":{"@type":"Organization","name":"Ascension Technologies","url":"https://atdao.org/"},"inLanguage":"en","license":"https://creativecommons.org/licenses/by-sa/4.0/"}
 </script>
 </head>
-<body style="--c:#d3a0ff">
+<body data-arm="stewardship" data-count="https://atdao-count.atdao.workers.dev/count" style="--c:#d3a0ff">
 <canvas id="field" aria-hidden="true"></canvas>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap"><a class="hub" href="https://atdao.org/" aria-label="Ascension Technologies, all projects" title="Ascension Technologies"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 2 28 28H4Z" stroke="currentColor" stroke-width="1.5"/><path d="M16 9.5 22 24H10Z" stroke="currentColor" opacity=".55"/><circle cx="16" cy="18.4" r="2.1" fill="currentColor"/></svg></a><a class="brand" href="./"><span>The Stewardship</span></a>
 <nav class="links" aria-label="Main"><a href="./#check">Check an AI</a><a href="./#promises">Ten promises</a><a href="ideas.html">The ideas</a><a href="governance.html">Governance</a><a href="signup.html">Join</a></nav>
 <details class="menu"><summary>Menu</summary><div><a href="./#check">Check an AI</a><a href="./#promises">Ten promises</a><a href="ideas.html">The ideas</a><a href="governance.html">Governance</a><a href="signup.html">Join</a></div></details></div></header>
 <main id="main">
-<section id="top" class="hero" data-rose="hero"><div class="wrap"><div class="copy"><h1>Is your AI on&nbsp;your&nbsp;side?</h1><p class="lead">Ten plain questions, about two minutes. Think of any AI you use. Nothing you answer leaves this page.</p><div class="row"><a class="btn main" href="#check">Check one now</a><a class="btn" href="#promises">See the ten promises</a></div></div></div></section>
+<section id="top" class="hero" data-rose="hero"><div class="wrap"><div class="copy"><h1>Is your AI on&nbsp;your&nbsp;side?</h1><p class="lead">Ten plain questions, about two minutes. Think of any AI you use. Your ten answers never leave this page.</p><div class="row"><a class="btn main" href="#check">Check one now</a><a class="btn" href="#promises">See the ten promises</a></div></div></div></section>
 
 <section id="check" data-rose="check" aria-label="Check an AI"><div class="wrap"><div class="desk">
 <noscript><p class="pane">The check needs JavaScript. You can still ask yourself the ten promises below.</p></noscript>
@@ -46,6 +46,7 @@
 <details id="more" class="deeper"><summary></summary><ul id="rest" class="next"></ul></details>
 <div id="maker"><details id="letter-box" class="deeper"><summary>Ask its maker</summary><p class="soft">A short letter with only the questions it left open. Change anything you like.</p><div class="field"><label for="which">Which AI is it?</label><input id="which" type="text" maxlength="60" autocomplete="off"></div><label class="sr" for="letter">Your letter</label><textarea id="letter" rows="11"></textarea><button type="button" class="btn" id="copy-letter">Copy the letter</button></details></div>
 <div class="row"><button type="button" class="btn main" id="copy-result">Copy my result</button><button type="button" class="btn" id="again">Check another</button></div>
+<div id="helped" class="helped" hidden><h3>Did this help you?</h3><div class="row"><button type="button" class="btn" value="yes">Yes</button><button type="button" class="btn" value="no">Not really</button></div><p class="soft" role="status" tabindex="-1">Answer only if you like. We count the answers, never who gave them.</p></div>
 </div>
 </div></div></section>
 
@@ -79,10 +80,12 @@
 <div><h3>Understand it</h3><ul><li><a href="ideas.html">The ideas</a></li><li><a href="governance.html">Governance</a></li><li><a href="log.html">Public log</a></li></ul></div>
 <div><h3>Take part</h3><ul><li><a href="signup.html">Join</a></li><li><a href="proposals.html">Proposals</a></li></ul></div></div>
 <div class="kin"><div data-connectome="the-stewardship"><a href="https://atdao.org/">Part of Ascension Technologies</a></div><a href="https://links.atdao.org/">All links</a></div>
+<p class="privacy" id="privacy"><b>Your privacy.</b> We count page views, how many people finish the ten questions and answers to “Did this help you?” as daily totals, and store nothing about who they came from. The counter runs on Cloudflare. If your browser asks not to be tracked, we don’t count you. <button type="button" data-count-choice hidden>Stop counting me</button></p>
 <p class="fine"><span>Words shared under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span><button type="button" data-motion>Pause motion</button></p></div></footer>
-<script src="assets/rosette.js?v=1" defer></script>
+<script src="assets/rosette.js?v=2" defer></script>
 <script src="assets/site.js?v=2" defer></script>
+<script src="assets/count.js?v=1" defer></script>
 <script src="assets/connectome-link.js?v=1" defer></script>
-<script src="assets/check.js?v=1" defer></script>
+<script src="assets/check.js?v=2" defer></script>
 </body>
 </html>

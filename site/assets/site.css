@@ -160,3 +160,6 @@ footer .connectome-sites{list-style:none;margin:0;padding:0}
 :is(.field,.ask) ::placeholder{color:var(--soft);opacity:.85}
 .ask{display:flex;gap:10px;flex-wrap:wrap}.ask input{flex:1 1 220px;width:auto;border-radius:99px;padding-inline:22px}
 button.btn{font:600 1rem/1.25 'Instrument Sans',sans-serif;color:inherit;cursor:pointer}button.btn.main{color:#150d1d}
+/* when a mouse leaves the page, the page rests a little darker until it is back (the "away" part of assets/site.js) */
+body::after{content:'';position:fixed;inset:0;z-index:90;pointer-events:none;background:#06040a;opacity:0;transition:opacity .6s ease-out}body.away::after{opacity:.3;transition:opacity 1.2s ease-in-out}
+@media print,(prefers-contrast:more){body::after{content:none}}

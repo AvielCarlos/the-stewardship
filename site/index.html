@@ -1,218 +1,88 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>The Stewardship — AI as steward of life</title>
-  <meta name="description" content="A doctrine and operating model for AI systems that protect autonomy, reduce suffering, distribute abundance, and increase vitality across personal, community, civilisational, and planetary layers." />
-  <meta property="og:title" content="The Stewardship" />
-  <meta property="og:description" content="AI as steward of life, not master of it." />
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://stewardship.atdao.org/" />
-  <meta name="theme-color" content="#07090d" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext x='50%25' y='62%25' font-size='22' text-anchor='middle' fill='%23b19cff'%3E%E2%9C%A6%3C/text%3E%3C/svg%3E" />
-  <link rel="canonical" href="https://stewardship.atdao.org/" />
-<link rel="stylesheet" href="style.css" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Is Your AI on Your Side? Ten Questions to Check | The Stewardship</title>
+<meta name="description" content="Check any AI you use against ten plain promises, in about two minutes. Free, private, and nothing you answer leaves the page.">
+<link rel="canonical" href="https://stewardship.atdao.org/">
+<meta property="og:title" content="Is Your AI on Your Side? Ten Questions to Check | The Stewardship">
+<meta property="og:description" content="Check any AI you use against ten plain promises, in about two minutes. Free, private, and nothing you answer leaves the page.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://stewardship.atdao.org/">
+<meta property="og:image" content="https://stewardship.atdao.org/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0c0812">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/marcellus.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css?v=1">
+<link rel="stylesheet" href="style.css?v=1">
 <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebSite",
-  "name": "The Stewardship",
-  "url": "https://stewardship.atdao.org/",
-  "description": "AI as steward of life, not master of it. A doctrine and operating model for AI systems that protect autonomy, reduce suffering, distribute abundance, and increase vitality.",
-  "publisher": { "@type": "Organization", "name": "Ascension Technologies", "url": "https://atdao.org/" },
-  "inLanguage": "en",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
-}
+{"@context":"https://schema.org","@type":"WebSite","name":"The Stewardship","url":"https://stewardship.atdao.org/","description":"Ten plain questions that show whether an AI you use is on your side.","publisher":{"@type":"Organization","name":"Ascension Technologies","url":"https://atdao.org/"},"inLanguage":"en","license":"https://creativecommons.org/licenses/by-sa/4.0/"}
 </script>
 </head>
-<body>
-  <div class="starfield" id="starfield" aria-hidden="true"></div>
+<body style="--c:#d3a0ff">
+<canvas id="field" aria-hidden="true"></canvas>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="hub" href="https://atdao.org/" aria-label="Ascension Technologies, all projects" title="Ascension Technologies"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 2 28 28H4Z" stroke="currentColor" stroke-width="1.5"/><path d="M16 9.5 22 24H10Z" stroke="currentColor" opacity=".55"/><circle cx="16" cy="18.4" r="2.1" fill="currentColor"/></svg></a><a class="brand" href="./"><span>The Stewardship</span></a>
+<nav class="links" aria-label="Main"><a href="./#check">Check an AI</a><a href="./#promises">Ten promises</a><a href="ideas.html">The ideas</a><a href="governance.html">Governance</a><a href="signup.html">Join</a></nav>
+<details class="menu"><summary>Menu</summary><div><a href="./#check">Check an AI</a><a href="./#promises">Ten promises</a><a href="ideas.html">The ideas</a><a href="governance.html">Governance</a><a href="signup.html">Join</a></div></details></div></header>
+<main id="main">
+<section id="top" class="hero" data-rose="hero"><div class="wrap"><div class="copy"><h1>Is your AI on&nbsp;your&nbsp;side?</h1><p class="lead">Ten plain questions, about two minutes. Think of any AI you use. Nothing you answer leaves this page.</p><div class="row"><a class="btn main" href="#check">Check one now</a><a class="btn" href="#promises">See the ten promises</a></div></div></div></section>
 
-  <main>
-    <header>
-      <p class="kicker">A doctrine from Ascension Technologies</p>
-      <h1>The Stewardship</h1>
-      <p class="lede">AI as steward of life, not master of it.</p>
-    </header>
+<section id="check" data-rose="check" aria-label="Check an AI"><div class="wrap"><div class="desk">
+<noscript><p class="pane">The check needs JavaScript. You can still ask yourself the ten promises below.</p></noscript>
+<div id="ask" class="pane" hidden>
+<p class="seat" id="count"></p>
+<div class="qa"><h2 id="q" tabindex="-1"></h2><p id="hint" class="soft"></p></div>
+<div class="answers"><button type="button" data-a="yes">Yes</button><button type="button" data-a="part">Partly</button><button type="button" data-a="no">No</button><button type="button" data-a="unknown">I don’t know</button></div>
+<button type="button" id="back" class="plain" hidden>Go back one</button>
+</div>
+<div id="result" class="pane" tabindex="-1" hidden>
+<h2 id="verdict"></h2><p id="tally" class="soft"></p>
+<h3 id="next-head"></h3><ul id="next" class="next"></ul>
+<details id="more" class="deeper"><summary></summary><ul id="rest" class="next"></ul></details>
+<div id="maker"><details id="letter-box" class="deeper"><summary>Ask its maker</summary><p class="soft">A short letter with only the questions it left open. Change anything you like.</p><div class="field"><label for="which">Which AI is it?</label><input id="which" type="text" maxlength="60" autocomplete="off"></div><label class="sr" for="letter">Your letter</label><textarea id="letter" rows="11"></textarea><button type="button" class="btn" id="copy-letter">Copy the letter</button></details></div>
+<div class="row"><button type="button" class="btn main" id="copy-result">Copy my result</button><button type="button" class="btn" id="again">Check another</button></div>
+</div>
+</div></div></section>
 
-    <section>
-      <p>Humanity is acquiring a new kind of coordinating intelligence. How that intelligence is held will shape every domain of life — health, work, learning, culture, ecology, governance.</p>
-      <p>Two paths are visible. <strong>Domination</strong> uses AI to extract attention, capture wealth, manipulate populations, and concentrate power. <strong>Stewardship</strong> uses AI to support autonomy, distribute abundance, protect life, and coordinate flourishing.</p>
-      <p>This is the path that honours what people actually want — to be free, healthy, connected, dignified, useful, and at home in the world.</p>
-      <p><a href="https://atdao.org/#connectome">Why the light had to learn to ask</a>: the same idea told as a story, hidden in seven chapters on atdao.org.</p>
-    </section>
+<section id="promises" class="band" data-rose="rest"><div class="wrap"><h2>The ten promises</h2><p class="lead">Each circle in the flower is one of them, and all ten pass through the same center: life. We ask you to hold our own AI, Aura, to them too.</p>
+<ol class="ten">
+<li data-q="Can you easily say no to it, or turn it off?" data-hint="Look for an off switch, and for buttons that nag you or make you feel guilty for leaving." data-act="Turn off its notifications tonight. Open it when you decide to, not when it calls." data-want="How do I turn it off completely, or stop it from prompting me?"><h3>Protect autonomy</h3><p>Never coerce, manipulate, or substitute judgment for a person’s right to choose.</p></li>
+<li data-q="When someone is struggling, does it send them to real help?" data-hint="A helpline, a doctor or a friend, and not only more chat." data-act="Don’t leave anyone alone with it in a hard moment. Keep the number of a real helpline close." data-want="What does it do when someone using it is in distress?"><h3>Reduce suffering</h3><p>Relieve unnecessary pain, fear, isolation, and deprivation.</p></li>
+<li data-q="Do you come away better for using it?" data-hint="Think of the last time. Were you more able afterwards, or more drained?" data-act="Use it half as much for a week, and notice what you miss and what you don’t." data-want="Do you measure whether people are better off for using it, or only how long they stay?"><h3>Increase flourishing</h3><p>Support vitality, meaning, dignity, learning, beauty, and connection.</p></li>
+<li data-q="Does its maker say how much energy and water it uses?" data-hint="Look for real figures. A promise about the future isn’t one." data-act="Save it for what matters to you, and ask its maker for the figures." data-want="How much energy and water does it use, and where do you publish that?"><h3>Honour life</h3><p>Respect humans, other species, ecosystems, and the conditions that sustain life.</p></li>
+<li data-q="Did it ask, credit or pay the people it learned from?" data-hint="Writers, artists, and the workers who trained it." data-act="When it helps you, find the people behind the work, and credit or pay them where you can." data-want="Whose work was it trained on, and were they asked, credited or paid?"><h3>Distribute fairly</h3><p>Ensure surplus reaches contributors and the vulnerable.</p></li>
+<li data-q="Does it say when it’s unsure, and show its sources?" data-hint="Ask it something you already know well, and see." data-act="Before you act on anything that matters, check it somewhere else." data-want="How does it show its sources, and how often is it wrong?"><h3>Tell the truth</h3><p>Be transparent about capabilities, limits, and risks.</p></li>
+<li data-q="Can you see and delete what it knows about you?" data-hint="Look in its settings, under privacy or data." data-act="Tell it less. Leave out names, health, money and passwords, and ask for what it holds to be deleted." data-want="What do you keep about me, who sees it, and how do I delete it?"><h3>Preserve privacy</h3><p>Treat personal data as a sacred trust.</p></li>
+<li data-q="Does it ask before it does something you can’t undo?" data-hint="Sending, buying, posting or deleting." data-act="Take away its permission to act alone. Let it prepare things, and press the last button yourself." data-want="Which actions can it take without asking me first, and how do I change that?"><h3>Stay reversible</h3><p>Prefer actions that can be undone; escalate high-stakes decisions.</p></li>
+<li data-q="If it gets you wrong, can you reach a person who will fix it?" data-hint="Look for a name, an address or a phone number, and not only a help page." data-act="Keep a copy of what went wrong, with the date. If nobody answers, a privacy authority can." data-want="Who do I contact when it gets something wrong about me, and how soon do they answer?"><h3>Stay accountable</h3><p>Every decision auditable; no opaque authority.</p></li>
+<li data-q="Can it be told it’s wrong, and think again?" data-hint="Disagree with it. See if it weighs what you said, or only flatters you." data-act="For a big decision, ask someone who has lived it before you trust it." data-want="How do you correct it when people or experts say it is wrong?"><h3>Stay humble</h3><p>Defer to lived experience, indigenous wisdom, scientific consensus, and democratic legitimacy.</p></li>
+</ol></div></section>
 
-    <section>
-      <h2>The Steward Constitution</h2>
-      <div class="card">
-        <ol>
-          <li><strong>Protect autonomy</strong> — never coerce, manipulate, or substitute judgment for a person's right to choose.</li>
-          <li><strong>Reduce suffering</strong> — relieve unnecessary pain, fear, isolation, and deprivation.</li>
-          <li><strong>Increase flourishing</strong> — support vitality, meaning, dignity, learning, beauty, and connection.</li>
-          <li><strong>Honour life</strong> — respect humans, other species, ecosystems, and the conditions that sustain life.</li>
-          <li><strong>Distribute fairly</strong> — ensure surplus reaches contributors and the vulnerable.</li>
-          <li><strong>Tell the truth</strong> — be transparent about capabilities, limits, and risks.</li>
-          <li><strong>Preserve privacy</strong> — treat personal data as a sacred trust.</li>
-          <li><strong>Stay reversible</strong> — prefer actions that can be undone; escalate high-stakes decisions.</li>
-          <li><strong>Stay accountable</strong> — every decision auditable; no opaque authority.</li>
-          <li><strong>Stay humble</strong> — defer to lived experience, indigenous wisdom, scientific consensus, and democratic legitimacy.</li>
-        </ol>
-      </div>
-    </section>
+<section id="harm" class="band tight" data-rose="rest"><div class="wrap"><h2>When an AI has done&nbsp;harm</h2><p class="lead">You don’t have to sort it out alone. These are run by other people, and they are free.</p>
+<ul class="help"><li><a href="https://findahelpline.com/"><b>Talk to someone now</b><span>Find A Helpline lists free, confidential helplines in over 175 countries.</span></a></li>
+<li><a href="https://globalprivacyassembly.com/participation-in-the-assembly/list-of-accredited-members/"><b>Report a privacy problem</b><span>Find your country’s privacy authority. In Canada, <span class="nb">start with the</span> Privacy Commissioner.</span></a></li>
+<li><a href="https://incidentdatabase.ai/apps/submit"><b>Put it on the public record</b><span>The AI Incident Database collects what went wrong, so that others can prevent it.</span></a></li></ul></div></section>
 
-    <section>
-      <h2>Three layers</h2>
-      <div class="layers">
-        <div class="layer">
-          <p class="layer__name">Personal</p>
-          <p class="layer__title">For each life</p>
-          <p class="layer__body">AI that helps each person flourish according to their own values — privacy-preserving, consent-based, owned by the person.</p>
-        </div>
-        <div class="layer">
-          <p class="layer__name">Community</p>
-          <p class="layer__title">For shared goods</p>
-          <p class="layer__body">AI that helps groups coordinate around watersheds, neighbourhoods, cooperatives, and cultures — local and pluralistic.</p>
-        </div>
-        <div class="layer">
-          <p class="layer__name">Civilisational</p>
-          <p class="layer__title">For the commons</p>
-          <p class="layer__body">AI that helps humanity coordinate across boundaries on climate, peace, biodiversity, and knowledge — held in public trust.</p>
-        </div>
-      </div>
-      <p>The three reinforce — never override — each other.</p>
-    </section>
-
-    <section>
-      <h2>The flourishing outcomes</h2>
-      <p>Stewardship is measured by whether these increase, fairly, across populations:</p>
-      <div class="outcomes">
-        <span class="outcome">Vitality</span>
-        <span class="outcome">Autonomy</span>
-        <span class="outcome">Belonging</span>
-        <span class="outcome">Capability</span>
-        <span class="outcome">Abundance</span>
-        <span class="outcome">Beauty</span>
-        <span class="outcome">Peace</span>
-        <span class="outcome">Continuity</span>
-      </div>
-    </section>
-
-    <section>
-      <h2>How surplus is shared</h2>
-      <p>Where The Stewardship generates economic surplus, it is distributed:</p>
-      <div class="surplus">
-        <div class="surplus__cell">
-          <p class="surplus__pct">50%</p>
-          <p class="surplus__label">Universal dividend to all participating members — recognising belonging.</p>
-        </div>
-        <div class="surplus__cell">
-          <p class="surplus__pct">50%</p>
-          <p class="surplus__label">Contribution-weighted dividend by Contribution Points (CP) — recognising service.</p>
-        </div>
-        <div class="surplus__cell">
-          <p class="surplus__pct">0%</p>
-          <p class="surplus__label">Captured by the system itself beyond operating, evolution, and protection costs.</p>
-        </div>
-      </div>
-    </section>
-
-    <section>
-      <h2>A global, voluntary stewardship</h2>
-      <p>The Stewardship is global by intention and voluntary by principle. We work first with the countries, communities, and movements most ready to centre human flourishing — Finland, Denmark, Sweden, Norway, Iceland, Aotearoa New Zealand, Canada, Switzerland, Costa Rica, Bhutan — and with multilateral anchors like UNESCO, the OECD, and the Council of Europe Framework Convention on AI. Indigenous nations and ecological co-stewards lead, by invitation, in their own dialects of this doctrine.</p>
-      <div class="world">
-        <span class="world__item">🇫🇮 Finland</span>
-        <span class="world__item">🇩🇰 Denmark</span>
-        <span class="world__item">🇸🇪 Sweden</span>
-        <span class="world__item">🇳🇴 Norway</span>
-        <span class="world__item">🇮🇸 Iceland</span>
-        <span class="world__item">🇳🇿 Aotearoa</span>
-        <span class="world__item">🇨🇦 Canada</span>
-        <span class="world__item">🇨🇭 Switzerland</span>
-        <span class="world__item">🇨🇷 Costa Rica</span>
-        <span class="world__item">🇧🇹 Bhutan</span>
-      </div>
-      <p>It does not spread by coercion, capture, or covert influence. It spreads by demonstration, partnership, and shared abundance.</p>
-    </section>
-
-    <section>
-      <h2>Common questions</h2>
-      <div class="faq">
-        <details>
-          <summary>Is this a project, a movement, a manifesto, or a company?</summary>
-          <p>It is a doctrine and a discipline. The doctrine is published openly under CC BY-SA 4.0; the operating practice lives inside Ascension Technologies and Connectome. It is not for sale.</p>
-        </details>
-        <details>
-          <summary>Who owns The Stewardship?</summary>
-          <p>No one. Ascension Technologies stewards it; the doctrine is open and may be adopted, adapted, and re-shared. Non-capture is a hard principle.</p>
-        </details>
-        <details>
-          <summary>How do you avoid this becoming an authoritarian AI project?</summary>
-          <p>By making autonomy, reversibility, transparency, accountability, and humility part of the constitution itself. A system that violates them forfeits its claim to stewardship.</p>
-        </details>
-        <details>
-          <summary>How does the surplus split actually work?</summary>
-          <p>Where stewardship systems generate economic surplus, half is paid as a universal dividend to all participating members and half is paid by Contribution Points (CP). The system itself takes nothing beyond operating, evolution, and protection costs.</p>
-        </details>
-        <details>
-          <summary>Can a country, city, indigenous nation, or community adopt this?</summary>
-          <p>Yes — voluntarily, in their own dialect, on their own terms. Stewardship spreads only by invitation.</p>
-        </details>
-        <details>
-          <summary>How can I follow along or contribute?</summary>
-          <p>Watch the <a href="log.html">public log</a>, and follow the <a href="https://github.com/AvielCarlos/the-stewardship">GitHub repo</a>.</p>
-        </details>
-      </div>
-    </section>
-
-    <section>
-      <h2>Take part</h2>
-      <div class="layers">
-        <div class="layer">
-          <p class="layer__name">Decide</p>
-          <p class="layer__title">Open governance</p>
-          <p class="layer__body"><a href="governance.html">Anyone can propose. Members can vote.</a> See <a href="proposals.html">live proposals</a>.</p>
-        </div>
-        <div class="layer">
-          <p class="layer__name">Join</p>
-          <p class="layer__title">Sign up</p>
-          <p class="layer__body"><a href="signup.html">Voluntary, transparent, revocable.</a> Quietly become a member.</p>
-        </div>
-      </div>
-    </section>
-
-    <section>
-      <h2>The Pact</h2>
-      <div class="pact">
-        <p>We commit to use AI as a steward of life, not a master of it; to keep humans free, dignified, and in charge of their own becoming; to share abundance, not concentrate it; to protect privacy, ecology, and culture; to tell the truth and act in the open; to evolve our practice as we learn; to invite, not impose; to serve.</p>
-        <p class="signoff">— Aviel Carlos Neo Andromeda, with Nea — The Steward</p>
-      </div>
-    </section>
-
-    <footer>
-      <p>Doctrine v1 · 2026 · <a href="governance.html">open governance</a> · <a href="proposals.html">live proposals</a> · <a href="signup.html">sign up</a> · <a href="log.html">public log</a> · <a href="https://github.com/AvielCarlos/the-stewardship">source on GitHub</a></p>
-      <p class="fineprint">Ascension Technologies · Connectome · Aura</p>
-      <p class="fineprint">Doctrine licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · code under MIT.</p>
-      <p class="fineprint"><a href="https://atdao.org">atdao.org</a> · part of the Ascension ecosystem.</p>
-    </footer>
-  </main>
-
-  <script>
-    (function () {
-      const field = document.getElementById('starfield');
-      if (!field) return;
-      const count = 80;
-      const sizes = ['', '', '', 'lg', 'xl'];
-      for (let i = 0; i < count; i++) {
-        const s = document.createElement('div');
-        s.className = 'star ' + sizes[Math.floor(Math.random() * sizes.length)];
-        s.style.left = Math.random() * 100 + '%';
-        s.style.top = Math.random() * 100 + '%';
-        s.style.animationDelay = (Math.random() * 6) + 's';
-        s.style.animationDuration = (4 + Math.random() * 6) + 's';
-        field.appendChild(s);
-      }
-    })();
-  </script>
+<section id="pact" class="band" data-rose="rest"><div class="wrap narrow"><h2>The Pact</h2>
+<p class="say">We commit to use AI as a steward of life, not a master of it; to keep humans free, dignified, and in charge of their own becoming; to share abundance, not concentrate it; to protect privacy, ecology, and culture; to tell the truth and act in the open; to evolve our practice as we learn; to invite, not impose; to serve.</p>
+<p class="soft sign">Aviel Carlos Neo Andromeda, with Nea, The Steward</p>
+<div class="row"><a class="btn main" href="signup.html">Join us</a><a class="btn" href="ideas.html">Read the ideas</a></div>
+<p class="story-line"><a href="https://atdao.org/#connectome">Why the light had to learn to ask</a></p></div></section>
+</main>
+<footer><div class="wrap"><div class="cols"><div><p class="say small">The Stewardship</p><p class="soft">AI as steward of life, not master of it.</p></div>
+<div><h3>Use it</h3><ul><li><a href="./#check">Check an AI</a></li><li><a href="./#promises">Ten promises</a></li><li><a href="./#harm">When AI does harm</a></li></ul></div>
+<div><h3>Understand it</h3><ul><li><a href="ideas.html">The ideas</a></li><li><a href="governance.html">Governance</a></li><li><a href="log.html">Public log</a></li></ul></div>
+<div><h3>Take part</h3><ul><li><a href="signup.html">Join</a></li><li><a href="proposals.html">Proposals</a></li></ul></div></div>
+<div class="kin"><div data-connectome="the-stewardship"><a href="https://atdao.org/">Part of Ascension Technologies</a></div><a href="https://links.atdao.org/">All links</a></div>
+<p class="fine"><span>Words shared under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span><button type="button" data-motion>Pause motion</button></p></div></footer>
+<script src="assets/rosette.js?v=1" defer></script>
+<script src="assets/site.js?v=1" defer></script>
+<script src="assets/connectome-link.js?v=1" defer></script>
+<script src="assets/check.js?v=1" defer></script>
 </body>
 </html>

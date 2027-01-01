@@ -23,31 +23,30 @@
     </section>
 
     <section>
-      <h2>Sign up — three lightweight options</h2>
-
-      <div class="layers">
-        <div class="layer">
-          <p class="layer__name">Email</p>
-          <p class="layer__title">Quietly join the list</p>
-          <p class="layer__body"><a href="mailto:aura.ai.intelligence@gmail.com?subject=Stewardship%20signup&body=Handle%3A%20%0ALocation%20%28optional%29%3A%20%0ACare%20about%3A%20%0AAnything%20else%3A%20">Email a one-line signup</a> with your handle and (optionally) where you are and what kind of stewardship matters to you.</p>
+      <h2>Sign up</h2>
+      <form class="card join" data-join="stewardship" data-to="https://atdao-forms.atdao.workers.dev/join" method="post" action="https://atdao-forms.atdao.workers.dev/join">
+        <div class="join__pair">
+          <div><label for="s-name">Handle</label><input id="s-name" name="name" type="text" autocomplete="nickname" maxlength="80" required /></div>
+          <div><label for="s-email">Email</label><input id="s-email" name="email" type="email" autocomplete="email" maxlength="254" required /></div>
         </div>
-        <div class="layer">
-          <p class="layer__name">GitHub</p>
-          <p class="layer__title">Open a member intro</p>
-          <p class="layer__body"><a href="https://github.com/AvielCarlos/the-stewardship/issues/new?title=%5Bmember%5D%20introduction&labels=member-intro&body=Handle%3A%20%0ALocation%20%28optional%29%3A%20%0ACare%20about%3A%20%0AAnything%20else%3A%20">Open a "member intro" issue</a> on GitHub. Public, transparent, and easy to verify.</p>
-        </div>
-        <div class="layer">
-          <p class="layer__name">Pact</p>
-          <p class="layer__title">Sign the Pact</p>
-          <p class="layer__body">Once Phase 2 opens, you'll be invited to sign The Pact and gain verified member status. Until then, your intro counts.</p>
-        </div>
-      </div>
+        <div><label for="s-place">Region or city <span>Optional</span></label><input id="s-place" name="place" type="text" autocomplete="address-level2" maxlength="120" /></div>
+        <div><label for="s-care">What kind of stewardship do you care about most? <span>Optional</span></label><input id="s-care" name="care" type="text" autocomplete="off" maxlength="200" placeholder="Personal, community, ecological…" /></div>
+        <div><label for="s-more">Anything else <span>Optional</span></label><textarea id="s-more" name="more" rows="3" maxlength="1000"></textarea></div>
+        <div class="trap" aria-hidden="true"><label for="s-site">Leave this empty</label><input id="s-site" name="website" type="text" tabindex="-1" autocomplete="off" /></div>
+        <label class="join__agree"><input type="checkbox" name="agree" required /><span>Yes, email me news about The Stewardship and membership. I can leave any time.</span></label>
+        <p class="join-note" role="alert" hidden></p>
+        <button type="submit" disabled>Become a member</button>
+        <noscript><p class="join-small">This form needs JavaScript. You can also write to <a href="mailto:aura.ai.intelligence@gmail.com">aura.ai.intelligence@gmail.com</a>.</p></noscript>
+        <p class="join-small">From Ascension Technologies Inc., 202-3440 Douglas St, Victoria BC V8Z 3L5. We keep this only for your membership, in our own database at Cloudflare, which may be outside Canada.</p>
+      </form>
+      <div class="card join-done" tabindex="-1" role="status" hidden><h3>Welcome</h3><p>You are on the list, with early-member status when we’re ready. When Phase 2 opens, we’ll invite you to sign The Pact.</p></div>
     </section>
 
     <section>
       <h2>What we ask for</h2>
       <ul>
         <li>A handle (your real name or a chosen one — your call).</li>
+        <li>An email address, so we can reach you.</li>
         <li>Optional: a region or city, so local stewardship circles can find you.</li>
         <li>Optional: what kind of stewardship you care most about (personal, community, civilisational, ecological, indigenous, etc.).</li>
       </ul>
@@ -77,5 +76,6 @@
   <script>
     (function(){var f=document.querySelector('.starfield');if(!f)return;var n=60,sz=['','','','lg','xl'];for(var i=0;i<n;i++){var s=document.createElement('div');s.className='star '+sz[Math.floor(Math.random()*sz.length)];s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.animationDelay=(Math.random()*6)+'s';s.style.animationDuration=(4+Math.random()*6)+'s';f.appendChild(s);}})();
   </script>
+  <script src="join.js" defer></script>
 </body>
 </html>

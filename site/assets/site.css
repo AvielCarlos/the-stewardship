@@ -167,4 +167,5 @@ body::after{content:'';position:fixed;inset:0;z-index:90;pointer-events:none;bac
 /* the one question, and what is counted (assets/count.js) */
 .helped{margin-top:29px;padding-top:29px;border-top:1px solid var(--line)}.helped .row{margin-top:17px}.helped [role=status]{margin-top:17px;font-size:.96rem;color:var(--soft)}.helped [role=status]:focus{outline:0}.privacy{max-width:72ch;margin-top:29px;font-size:.94rem;color:var(--soft)}.privacy b{color:var(--ink);font-weight:600}
 .privacy button{font:inherit;color:var(--ink);background:none;border:0;padding:10px 0;margin:-10px 0;cursor:pointer;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em}
-#result #helped .row{border:0;padding:0}
+#result #helped .row{border:0;padding:0;margin-top:17px}
+#result #maker[hidden]+.row{margin-top:17px}

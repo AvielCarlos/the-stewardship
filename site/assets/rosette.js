@@ -17,7 +17,7 @@ function read() { try { return localStorage.getItem('still'); } catch { return n
 
 const spots = {                                                       // center x, center y, radius of one circle, strength
   hero:  () => tall.matches ? [W / 2, H * .285, Math.min(W * .225, H * .118), 1] : [W * .715, H * .5, Math.min(W * .135, H * .222), 1],
-  check: () => tall.matches ? [W / 2, 72 + H * .15, Math.min(W * .15, H * .072), 1] : [Math.max(W / 2 - 620, W * .05) + Math.min(W * .21, 290), Math.min(H * .53, desk.getBoundingClientRect().bottom - Math.min(W * .1, H * .185, 156) * 2.1), Math.min(W * .1, H * .185, 156), 1], // it leaves with its own section, so the next heading never crosses it
+  check: () => tall.matches ? [W / 2, 72 + H * .15, Math.min(W * .15, H * .072), 1] : [Math.max(W / 2 - 620, W * .05) + Math.min(W * .21, 290), Math.min(H * .53, desk.getBoundingClientRect().bottom - Math.min(W * .0925, H * .185, 156) * 2.1), Math.min(W * .0925, H * .185, 156), 1], // it leaves with its own section, so the next heading never crosses it
   rest:  () => tall.matches ? [W / 2, H * .5, W * .3, .14] : [W * .84, H * .55, Math.min(W * .15, H * .25), .34],
 };
 const desk = document.querySelector('#check') || document.body;

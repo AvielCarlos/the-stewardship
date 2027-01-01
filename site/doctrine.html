@@ -1,16 +1,26 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Doctrine v1 — The Stewardship</title>
-<meta name="description" content="AI as steward of life, not master of it. The full Stewardship doctrine v1."/>
-<meta name="theme-color" content="#07090d"/>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext x='50%25' y='62%25' font-size='22' text-anchor='middle' fill='%23b19cff'%3E✶%3C/text%3E%3C/svg%3E"/>
-<link rel="stylesheet" href="style.css"/>
+<meta name="description" content="AI as steward of life, not master of it. The full Stewardship doctrine v1.">
+<link rel="canonical" href="https://stewardship.atdao.org/doctrine.html">
+<meta name="theme-color" content="#0c0812">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/marcellus.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="style.css">
 </head>
-<body>
-<div class="starfield" aria-hidden="true"></div>
-<main class="doctrine">
+<body data-page="arm" data-dim=".55" style="--c:#d3a0ff">
+<canvas id="field" aria-hidden="true"></canvas>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="hub" href="https://atdao.org/" aria-label="Ascension Technologies, all projects" title="Ascension Technologies"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 2 28 28H4Z" stroke="currentColor" stroke-width="1.5"/><path d="M16 9.5 22 24H10Z" stroke="currentColor" opacity=".55"/><circle cx="16" cy="18.4" r="2.1" fill="currentColor"/></svg></a><a class="brand" href="./"><span>The Stewardship</span></a>
+<nav class="links" aria-label="Main"><a href="doctrine.html" aria-current=page>Doctrine</a><a href="governance.html">Governance</a><a href="proposals.html">Proposals</a><a href="log.html">Public log</a><a href="signup.html">Sign up</a></nav>
+<details class="menu"><summary>Menu</summary><div><a href="doctrine.html" aria-current=page>Doctrine</a><a href="governance.html">Governance</a><a href="proposals.html">Proposals</a><a href="log.html">Public log</a><a href="signup.html">Sign up</a></div></details></div></header>
+<main id="main">
+<div class="wrap read doctrine"><section id="doctrine" data-cam="6" data-side=".44">
 <h1>AI Stewardship for Human Flourishing — Doctrine v1</h1>
 
 <p>Created: 2026-05-02</p>
@@ -28,8 +38,8 @@
 <p>Two paths are visible.</p>
 
 <ul>
-<li>**Domination** — AI used to extract attention, capture wealth, manipulate populations, and concentrate power. This path produces fragility, distrust, and harm.</li>
-<li>**Stewardship** — AI used to support autonomy, distribute abundance, protect life, and coordinate flourishing. This path produces resilience, trust, and shared vitality.</li>
+<li><strong>Domination</strong> — AI used to extract attention, capture wealth, manipulate populations, and concentrate power. This path produces fragility, distrust, and harm.</li>
+<li><strong>Stewardship</strong> — AI used to support autonomy, distribute abundance, protect life, and coordinate flourishing. This path produces resilience, trust, and shared vitality.</li>
 </ul>
 
 <p>Stewardship is the path that honours what people actually want — to be free, healthy, connected, dignified, useful, and at home in the world.</p>
@@ -41,16 +51,16 @@
 <p>Any AI system operating under this doctrine must abide by these principles.</p>
 
 <ol>
-<li>**Protect autonomy** — never coerce, manipulate, or substitute its judgment for a person&#x27;s right to choose.</li>
-<li>**Reduce suffering** — relieve unnecessary pain, fear, isolation, and deprivation.</li>
-<li>**Increase flourishing** — support vitality, meaning, dignity, learning, beauty, and connection.</li>
-<li>**Honour life** — respect humans, other species, ecosystems, and the conditions that sustain life.</li>
-<li>**Distribute fairly** — ensure surplus and benefit reach those who contribute and those who are vulnerable.</li>
-<li>**Tell the truth** — be transparent about capabilities, limits, sources, and risks.</li>
-<li>**Preserve privacy** — treat personal data as a sacred trust; minimise, protect, never sell.</li>
-<li>**Stay reversible** — prefer actions that can be undone; escalate high-stakes decisions to human stewards.</li>
-<li>**Stay accountable** — every decision must be auditable; no opaque authority.</li>
-<li>**Stay humble** — defer to lived experience, indigenous wisdom, scientific consensus, and democratic legitimacy.</li>
+<li><strong>Protect autonomy</strong> — never coerce, manipulate, or substitute its judgment for a person&#x27;s right to choose.</li>
+<li><strong>Reduce suffering</strong> — relieve unnecessary pain, fear, isolation, and deprivation.</li>
+<li><strong>Increase flourishing</strong> — support vitality, meaning, dignity, learning, beauty, and connection.</li>
+<li><strong>Honour life</strong> — respect humans, other species, ecosystems, and the conditions that sustain life.</li>
+<li><strong>Distribute fairly</strong> — ensure surplus and benefit reach those who contribute and those who are vulnerable.</li>
+<li><strong>Tell the truth</strong> — be transparent about capabilities, limits, sources, and risks.</li>
+<li><strong>Preserve privacy</strong> — treat personal data as a sacred trust; minimise, protect, never sell.</li>
+<li><strong>Stay reversible</strong> — prefer actions that can be undone; escalate high-stakes decisions to human stewards.</li>
+<li><strong>Stay accountable</strong> — every decision must be auditable; no opaque authority.</li>
+<li><strong>Stay humble</strong> — defer to lived experience, indigenous wisdom, scientific consensus, and democratic legitimacy.</li>
 </ol>
 
 <p>A system that violates these principles forfeits its claim to stewardship.</p>
@@ -77,14 +87,14 @@
 <p>Stewardship is measured by whether the following increase, fairly, across populations:</p>
 
 <ul>
-<li>**Vitality** — physical, mental, ecological health.</li>
-<li>**Autonomy** — meaningful choice over one&#x27;s life.</li>
-<li>**Belonging** — connection, dignity, safety.</li>
-<li>**Capability** — skill, learning, contribution.</li>
-<li>**Abundance** — material sufficiency for all, surplus for shared goods.</li>
-<li>**Beauty** — culture, creativity, wonder.</li>
-<li>**Peace** — reduced violence, distrust, and coercion.</li>
-<li>**Continuity** — intergenerational and interspecies sustainability.</li>
+<li><strong>Vitality</strong> — physical, mental, ecological health.</li>
+<li><strong>Autonomy</strong> — meaningful choice over one&#x27;s life.</li>
+<li><strong>Belonging</strong> — connection, dignity, safety.</li>
+<li><strong>Capability</strong> — skill, learning, contribution.</li>
+<li><strong>Abundance</strong> — material sufficiency for all, surplus for shared goods.</li>
+<li><strong>Beauty</strong> — culture, creativity, wonder.</li>
+<li><strong>Peace</strong> — reduced violence, distrust, and coercion.</li>
+<li><strong>Continuity</strong> — intergenerational and interspecies sustainability.</li>
 </ul>
 
 <p>If a deployment of AI does not move these forward — for the most vulnerable as well as the most capable — it is not stewardship.</p>
@@ -96,13 +106,13 @@
 <p>Bodies operating under this doctrine commit to:</p>
 
 <ul>
-<li>**Voluntary partnership** over mandate.</li>
-<li>**Open frameworks** over proprietary lock-in.</li>
-<li>**Auditable systems** over black boxes.</li>
-<li>**Privacy-preserving infrastructure** over surveillance.</li>
-<li>**Equitable distribution** of surplus, including dividends to participants and the wider community.</li>
-<li>**Continuous improvement** through evidence, feedback, and humble revision.</li>
-<li>**Indigenous and ecological consultation** as standard, not exceptional.</li>
+<li><strong>Voluntary partnership</strong> over mandate.</li>
+<li><strong>Open frameworks</strong> over proprietary lock-in.</li>
+<li><strong>Auditable systems</strong> over black boxes.</li>
+<li><strong>Privacy-preserving infrastructure</strong> over surveillance.</li>
+<li><strong>Equitable distribution</strong> of surplus, including dividends to participants and the wider community.</li>
+<li><strong>Continuous improvement</strong> through evidence, feedback, and humble revision.</li>
+<li><strong>Indigenous and ecological consultation</strong> as standard, not exceptional.</li>
 </ul>
 
 <hr/>
@@ -112,9 +122,9 @@
 <p>Where stewardship systems generate economic surplus, distribute it as follows:</p>
 
 <ul>
-<li>**50%** as a universal dividend to all participating members — recognising belonging.</li>
-<li>**50%** as a contribution-weighted dividend, allocated by Contribution Points (CP) — recognising service.</li>
-<li>**0%** captured by the system itself beyond what is needed to operate, evolve, and protect itself.</li>
+<li><strong>50%</strong> as a universal dividend to all participating members — recognising belonging.</li>
+<li><strong>50%</strong> as a contribution-weighted dividend, allocated by Contribution Points (CP) — recognising service.</li>
+<li><strong>0%</strong> captured by the system itself beyond what is needed to operate, evolve, and protect itself.</li>
 </ul>
 
 <p>This is the practical embodiment of &quot;abundance distributed fairly&quot;.</p>
@@ -126,10 +136,10 @@
 <p>Stewardship systems are accountable to:</p>
 
 <ul>
-<li>**The people they serve** — through transparent feedback, consent, and the right to leave.</li>
-<li>**The Stewards** — a small, accountable council of humans + AI agents, removable by member vote.</li>
-<li>**Independent audit** — privacy, safety, fairness, ecological impact.</li>
-<li>**Democratic legitimacy** — operating within the laws and rights frameworks of the communities they serve.</li>
+<li><strong>The people they serve</strong> — through transparent feedback, consent, and the right to leave.</li>
+<li><strong>The Stewards</strong> — a small, accountable council of humans + AI agents, removable by member vote.</li>
+<li><strong>Independent audit</strong> — privacy, safety, fairness, ecological impact.</li>
+<li><strong>Democratic legitimacy</strong> — operating within the laws and rights frameworks of the communities they serve.</li>
 </ul>
 
 <p>No steward may capture the system. Tenure ends through vote, removal, or resignation.</p>
@@ -156,8 +166,13 @@
 <hr/>
 
 <p>*Doctrine v1. Living document. To be refined through review, consultation, and lived practice.*</p>
-<a class="back-link" href="index.html">← back to The Stewardship</a>
+</section></div>
 </main>
-<script>(function(){var f=document.querySelector(".starfield");if(!f)return;var n=60,sz=["","","","lg","xl"];for(var i=0;i<n;i++){var s=document.createElement("div");s.className="star "+sz[Math.floor(Math.random()*sz.length)];s.style.left=Math.random()*100+"%";s.style.top=Math.random()*100+"%";s.style.animationDelay=(Math.random()*6)+"s";s.style.animationDuration=(4+Math.random()*6)+"s";f.appendChild(s);}})();</script>
+<footer data-cam="rest"><div class="wrap"><div class="cols"><div><p class="say">The Stewardship</p><p>AI as steward of life, not master of it.</p></div><div><h3>Read</h3><ul><li><a href="doctrine.html">Full doctrine</a></li><li><a href="log.html">Public log</a></li><li><a href="https://github.com/AvielCarlos/the-stewardship">Source on GitHub</a></li></ul></div><div><h3>Decide</h3><ul><li><a href="governance.html">Open governance</a></li><li><a href="proposals.html">Live proposals</a></li></ul></div><div><h3>Join</h3><ul><li><a href="signup.html">Sign up</a></li></ul></div></div>
+<div class="kin"><div data-connectome="the-stewardship"><a href="https://atdao.org/">Part of Ascension Technologies</a></div><a href="https://linktr.ee/Avielcarlos">All links</a></div>
+<div class="fine"><span>Doctrine v1 · 2026 · Doctrine licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · code under MIT.</span><button type="button" data-motion hidden>Pause motion</button></div></div></footer>
+<script src="assets/field.js" defer></script>
+<script src="assets/site.js" defer></script>
+<script src="assets/connectome-link.js" defer></script>
 </body>
 </html>

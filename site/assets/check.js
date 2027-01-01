@@ -1,4 +1,4 @@
-/* The ten questions. Answers live in this page's memory only: nothing is stored or sent. */
+/* The ten questions. Answers live in this page's memory only: none of them is stored or sent. Only "finished" is counted (count.js). */
 (() => {
 const Q = [...document.querySelectorAll('#promises [data-q]')].map(li => ({ name: li.querySelector('h3').textContent, ask: li.dataset.q, hint: li.dataset.hint, act: li.dataset.act, want: li.dataset.want }));
 const $ = id => document.getElementById(id), box = $('ask'), end = $('result'), rose = window.rosette || { states: Array(10).fill(null), wake() {} };
@@ -20,7 +20,7 @@ function finish() {
   $('next-head').textContent = gaps.length ? 'What you can do about it' : 'Every promise kept. Tell someone, because that is rare.'; $('next').replaceChildren(...gaps.slice(0, 3).map(item)); $('rest').replaceChildren(...gaps.slice(3).map(item)); $('more').hidden = gaps.length < 4; $('more').open = false; $('more').querySelector('summary').textContent = `${gaps.length - 3} more`;
   $('maker').hidden = !gaps.length; $('letter-box').open = false;
   write = () => { $('letter').value = `Hello,\n\nI use ${its()}, and I’d like to understand it better. Could you please tell me:\n\n${gaps.map((q, i) => `${i + 1}. ${q.want}`).join('\n')}\n\nA plain answer, or a link to where you already explain it, would be very welcome.\n\nThank you.`; }; write();
-  end.focus({ preventScroll: true }); reach();
+  end.focus({ preventScroll: true }); reach(); document.dispatchEvent(new Event('arm:finished'));
 }
 const reach = () => { const r = $('check').getBoundingClientRect(); if (Math.abs(r.top) > 90) $('check').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); };
 box.addEventListener('click', e => { const b = e.target.closest('[data-a]'); if (b) { rose.states[at] = b.dataset.a; at < Q.length - 1 ? show(at + 1, true) : finish(); } });

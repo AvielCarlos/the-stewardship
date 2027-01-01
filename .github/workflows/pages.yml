@@ -19,8 +19,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Build doctrine page
-        run: python3 site/scripts/build-doctrine.py
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:

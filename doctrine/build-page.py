@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
-"""Render doctrine/doctrine-v1.md into site/doctrine.html (lightweight markdown)."""
+"""Render doctrine/doctrine-v1.md into site/doctrine.html (lightweight markdown).
+
+Not run on deploy: the doctrine is an internal draft until Avi approves it for publication."""
 from __future__ import annotations
 
 import html
 import re
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 SRC = ROOT / "doctrine" / "doctrine-v1.md"
 DST = ROOT / "site" / "doctrine.html"
 

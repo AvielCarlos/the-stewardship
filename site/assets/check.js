@@ -3,7 +3,7 @@
 const Q = [...document.querySelectorAll('#promises [data-q]')].map(li => ({ name: li.querySelector('h3').textContent, ask: li.dataset.q, hint: li.dataset.hint, act: li.dataset.act, want: li.dataset.want }));
 const $ = id => document.getElementById(id), box = $('ask'), end = $('result'), rose = window.rosette || { states: Array(10).fill(null), wake() {} };
 const WORD = { yes: 'Yes', part: 'Partly', no: 'No', unknown: 'I don’t know' };
-let at = 0, write = () => {}; const name = () => $('which').value.trim(), its = () => name() || 'this AI';
+let at = 0, write = () => {}; const name = () => $('which').value.trim(), its = () => name() || 'this synthetic intelligence';
 document.documentElement.classList.add('js');
 function show(i, focus) {
   at = i; rose.asked = true; rose.now = i; rose.wake(); box.hidden = false; end.hidden = true;
